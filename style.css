@@ -1,0 +1,76 @@
+*{
+    box-sizing: border-box; 
+}
+:root{
+    --bg-dark: #020617;
+    --accent-mint: #2dd4bf;
+    --glass-bg: rgba(15, 23, 42, 0.7);
+}
+body{
+    height: 100vh;
+    background: radial-gradient(circle at top right, #0d948822, transparent), 
+              radial-gradient(circle at bottom left, #2dd4bf11, transparent),
+              var(--bg-dark); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form{
+    width: 420px;
+    height: 520px;
+    padding-top: 60px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(45, 212, 191, 0.2); 
+    box-shadow: 0 0 20px rgba(45, 212, 191, 0.3);
+    border-radius: 0px 50px 0px 50px;
+   
+}
+.top-text, .username, .password, .submit{
+    display: block;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    outline: none;
+}
+.top-text{
+    font-size: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.username, .password{
+    font-size: 15px;
+    margin-top: 50px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid #334155;
+    width: 350px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px rgba(45, 212, 191, 0.3);
+    text-align: left;
+}
+.submit{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    padding: 8px 15px;
+    margin-top: 50px;
+    background: var(--accent-mint);
+    transition: 0.5s;
+    border: solid 3px rgba(255,255,255,0);
+    border-radius: 30px;
+    color: rgb(0,0,0);
+    text-shadow: 0 0 1px rgb(68,68,68);
+}
+.submit:hover{
+    box-shadow: 0 0 30px rgba(45, 212, 191, 0.6);
+    transform: translateY(-2px);
+   
+}
+#tsparticles {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1; /* Kartın arkasında kalması için */
+  background-color: #020617; /* Cyber Mint ana rengin */
+}
